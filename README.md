@@ -26,7 +26,7 @@
 - 🔬 Advisory solutions for **C-Suite executives** with data-driven insights
 - 💡 Currently exploring **Agentic AI**, **Multimodal LLMs** & **MCP Servers**
 - 👯 Open to collaborating on impactful **AI/GenAI Open Source** projects
-- 📫 Reach me at: **[sree.soham@gmail.com](mailto:sree.soham@gmail.com)**
+- 📫 Reach me at: **[soham.ganguly@cognizant.com](mailto:soham.ganguly@cognizant.com)**
 - 💬 Ask me about **GenAI, LLMs, Data Strategy, Prompt Engineering**
 - ⚡ Fun fact: Passionate about **music, gaming, memes & travelling**!
 
